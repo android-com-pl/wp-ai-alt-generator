@@ -10,4 +10,8 @@ node_modules
 vendor
 build
 
+# AI
 .agents
+.claude
+.codex
+.junie

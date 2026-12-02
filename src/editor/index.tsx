@@ -1,11 +1,13 @@
-import type { ComponentType } from 'react';
-import { type BlockEdit } from '@wordpress/block-editor';
+import type { BlockEdit } from '@wordpress/block-editor';
+import type { ComponentProps, ComponentType } from 'react';
 import { addFilter } from '@wordpress/hooks';
 import GalleryBlockInspectorControls from './components/GalleryBlockInspectorControls';
 import ImageBlockInspectorControls from './components/ImageBlockInspectorControls';
 
+type BlockEditProps = ComponentProps<typeof BlockEdit>;
+
 const withGenerateAltButton =
-  (BlockEdit: ComponentType) => (props: BlockEdit.Props) => {
+  (BlockEdit: ComponentType<BlockEditProps>) => (props: BlockEditProps) => {
     const { clientId, name, attributes, setAttributes } = props as
       | BlockProps<'*', any>
       | ImageBlockProps

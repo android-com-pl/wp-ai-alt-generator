@@ -1,65 +1,75 @@
 {
-  "version": 1,
+  "version": 2,
   "skills": {
     "blueprint": {
       "source": "WordPress/agent-skills",
       "sourceType": "github",
       "skillPath": "skills/blueprint/SKILL.md",
-      "computedHash": "377e75b2481be93113ba4a51b1f9c477d037a5edb001d3956e3f920860570c1f"
+      "computedHash": "295c9483014ec56e2c59553569eee5c2496d681a7a2a6d90bd64e44c3c705ce1",
+      "commit": "2410a9f553542c213f1605db8e02e70acae8e43a"
     },
     "wp-abilities-api": {
       "source": "WordPress/agent-skills",
       "sourceType": "github",
       "skillPath": "skills/wp-abilities-api/SKILL.md",
-      "computedHash": "2d665cca2211a87ddde2d37eadd95395f06b9bc48d02b1ea18c0a616d5c84d19"
+      "computedHash": "01e1f1a82c7f30be24a67e2093a7d2dff7a9374cd7a24c4e73e5037d075a052a",
+      "commit": "2410a9f553542c213f1605db8e02e70acae8e43a"
     },
     "wp-abilities-audit": {
       "source": "WordPress/agent-skills",
       "sourceType": "github",
       "skillPath": "skills/wp-abilities-audit/SKILL.md",
-      "computedHash": "2b1bcf75a733175b489efecb802fe094dd047252d4788f08637c9c9e2d053544"
+      "computedHash": "3a968133ec9e55b84ac091abcd35c3d329a7f63c774402f9e91f3f0818aac7df",
+      "commit": "2410a9f553542c213f1605db8e02e70acae8e43a"
     },
     "wp-abilities-verify": {
       "source": "WordPress/agent-skills",
       "sourceType": "github",
       "skillPath": "skills/wp-abilities-verify/SKILL.md",
-      "computedHash": "ff3a70b5cee7f6b653efbd3c546eac64edfbc12ff80eb400f4993e1933faee85"
+      "computedHash": "1c4f7a479d29789dc72b960aceb1b238157f81f780f5ced52e3867b5dc75e9b9",
+      "commit": "2410a9f553542c213f1605db8e02e70acae8e43a"
     },
     "wp-ability-development": {
       "source": "WordPress/agent-skills",
       "sourceType": "github",
       "skillPath": "skills/wp-ability-development/SKILL.md",
-      "computedHash": "a19c38f84036fb413549135fa3b36b114e8f1190df2aa3b6b9a7d7883cdeb9a7"
+      "computedHash": "0d2dfb82cc96cfa547144a60ad3a06c17e0225b1e72f95da6a2bc53d63eb742a",
+      "commit": "2410a9f553542c213f1605db8e02e70acae8e43a"
     },
     "wp-env": {
       "source": "WordPress/agent-skills",
       "sourceType": "github",
       "skillPath": "skills/wp-env/SKILL.md",
-      "computedHash": "b8cc24d285c0bde15222b37dc2eeb2d427a5b0f2f766ed2333d2ee581f8c6c81"
+      "computedHash": "b9f3bb16fe4edf5dc509703c140fa9616254d30c141360268569fee974a9918d",
+      "commit": "2410a9f553542c213f1605db8e02e70acae8e43a"
     },
     "wp-plugin-development": {
       "source": "WordPress/agent-skills",
       "sourceType": "github",
       "skillPath": "skills/wp-plugin-development/SKILL.md",
-      "computedHash": "317de0b7e3fdb7b2af5f72ae65445bcbeeadef3db9a2f0d23cdbb43ed8f65e8b"
+      "computedHash": "dbfe220976e2eec5dc90aef6163a873e2cea000bbe007de44d1f7949a4cf4ee6",
+      "commit": "2410a9f553542c213f1605db8e02e70acae8e43a"
     },
     "wp-plugin-directory-guidelines": {
       "source": "WordPress/agent-skills",
       "sourceType": "github",
       "skillPath": "skills/wp-plugin-directory-guidelines/SKILL.md",
-      "computedHash": "b74709d35b1065a99b9cf87acf211e71fe04b58850ea3e4e1060f28cedd53af6"
+      "computedHash": "d8da545c30a48ed02a7b40f38cf60a71672aa721293f57493768ff35512e836b",
+      "commit": "2410a9f553542c213f1605db8e02e70acae8e43a"
     },
     "wp-project-triage": {
       "source": "WordPress/agent-skills",
       "sourceType": "github",
       "skillPath": "skills/wp-project-triage/SKILL.md",
-      "computedHash": "08f050cb3f2e651cca849e689552cbfeef3b0e3b0a8365ab8af00e8b30080a2e"
+      "computedHash": "e8dc1979ef22c9b8b94856a0f49d2c47bba7e3d519b34290de366cc02f67ccba",
+      "commit": "2410a9f553542c213f1605db8e02e70acae8e43a"
     },
     "wp-rest-api": {
       "source": "WordPress/agent-skills",
       "sourceType": "github",
       "skillPath": "skills/wp-rest-api/SKILL.md",
-      "computedHash": "c52f53b0ba5e171fe8f0967a21ffa51a2466a1ebe0dccb65c3adc91545b45ae9"
+      "computedHash": "a043a646817a302c5d5602b78acd1ceb0f583d93bdd3bf74b97f4eee9ccf5432",
+      "commit": "2410a9f553542c213f1605db8e02e70acae8e43a"
     }
   }
 }
