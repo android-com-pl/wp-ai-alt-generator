@@ -84,7 +84,13 @@ class Abilities {
                 'required' => ['attachment_id', 'alt'],
             ],
             'meta' => [
+                'public' => true,
                 'show_in_rest' => true,
+                'annotations' => [
+                    'readonly' => false,
+                    'destructive' => true,
+                    'idempotent' => false,
+                ],
             ],
         ]);
     }
